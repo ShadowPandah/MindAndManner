@@ -1,0 +1,13 @@
+{
+  "Nickname": "Mind and Manner",
+  "Visibility": "Visible",
+  "OneLineDescription": "Recover AI Overhaul routines that equipment or appearance plugins reverted.",
+  "LongDescription": "AI-generated Skyrim Special Edition patcher. Reads enabled NPC overrides, preserves unrelated fields and skips ambiguous conflicts. See the README for compatibility and testing.",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [
+    "AI Overhaul.esp"
+  ],
+  "TargetedReleases": [
+    "SkyrimSE"
+  ]
+}
