@@ -25,3 +25,10 @@ To build the source separately run `dotnet build MindAndManner.sln -c Release`. 
 ## Verification
 
 Offline Release compilation and a read-only check using overlapping actors in AI Overhaul and Cloaks of Skyrim produced one in-memory override in the selected source pair. Empty inputs, a changed winner and an unknown intervening NPC editor were also checked. The comparison used a reduced plugin order and wrote no game files. Behavior in a full load order and in-game appearance remain to be tested.
+
+## Contributors
+
+- [ShadowPandah](https://github.com/ShadowPandah) chose the compatibility goals and maintains this project.
+- [OpenAI Codex](https://github.com/codex) contributed the AI-generated implementation, documentation and checks.
+
+The linked mods and upstream tools belong to their respective authors.
